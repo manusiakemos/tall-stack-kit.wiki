@@ -128,3 +128,11 @@ public function setMap()
     
 ```
 
+## form group
+
+```blade
+<x-kit::form-group input-id="name" text-label="name" error-name="name">
+
+</x-kit::form-group>
+```
+
