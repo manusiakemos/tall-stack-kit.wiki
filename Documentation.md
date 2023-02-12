@@ -68,6 +68,11 @@ public array $range = [
 use WithFileUploads;
 public $image;
 
+ if ($this->updateMode){
+    #hapus file lama
+    $paths = "/uploads/post/{$db->thumbnail}";
+    Storage::disk('public')->delete($paths);
+}
 $filename = $this->image->hashName();
 $this->image->storeAs('uploads', $filename, 'public');
 ```
