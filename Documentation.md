@@ -91,7 +91,7 @@ public string $content;
 <x-kit::editor wire:model.defer="content" id="content"/>
 ```
 
-## Location Picker
+## Map Picker
 
 ```php
 public $latitude = '-6.175110';
